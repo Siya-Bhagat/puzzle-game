@@ -1,0 +1,111 @@
+name: puzzle_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  webview_flutter: ^4.7.0  # ✅ WebView plugin for HTML
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/index.html
+    - assets/style.css
+    - assets/script.js
+    - assets/images/animals/cat.jpg
+    - assets/images/animals/dog.webp
+    - assets/images/animals/lion.jpg
+    - assets/images/animals/bear.jpg
+    - assets/images/animals/giraffe.jpg
+    - assets/images/animals/leopard.jpg
+    - assets/images/animals/panda.jpg
+    - assets/images/animals/tiger.jpg
+    - assets/images/animals/zebra.jpg
+    - assets/images/animals/kangaroo.jpg
+    - assets/images/animals/cheetah.webp
+    - assets/images/animals/deer.webp
+    - assets/images/birds/parrot.webp
+    - assets/images/birds/peacock.webp
+    - assets/images/birds/owl.jpg
+    - assets/images/birds/crow.jpg
+    - assets/images/birds/cukoo.jpg
+    - assets/images/birds/humming_bird.jpg
+    - assets/images/birds/eagle.jpg
+    - assets/images/birds/kingfisher.jpg
+    - assets/images/birds/love_birds.jpg
+    - assets/images/birds/pigeon.jpg
+    - assets/images/birds/sparrow.jpg
+    - assets/images/birds/woodpecker.jpg
+    - assets/images/flowers/rose.webp
+    - assets/images/flowers/sunflower.jpg
+    - assets/images/flowers/tulip.jpg
+    - assets/images/flowers/jasmine.jpg
+    - assets/images/flowers/lavender.jpg
+    - assets/images/flowers/lily.jpg
+    - assets/images/flowers/lotus.jpg
+    - assets/images/flowers/marigold.jpg
+    - assets/images/flowers/orchid.jpg
+    - assets/images/flowers/cherry_blossom.webp
+    - assets/images/flowers/daisy.webp
+    - assets/images/flowers/hibiscus.webp
+    - assets/images/fruits/apple.jpg
+    - assets/images/fruits/mango.webp
+    - assets/images/fruits/grapes.jpg
+    - assets/images/fruits/cherry.jpg
+    - assets/images/fruits/lichi.jpg
+    - assets/images/fruits/orange.jpg
+    - assets/images/fruits/strawberry.jpg
+    - assets/images/fruits/watermelon.jpg
+    - assets/images/fruits/black_grapes.avif
+    - assets/images/fruits/blue_berry.webp
+    - assets/images/fruits/dragon_fruit.webp
+    - assets/images/fruits/pomegranate.webp
+    - assets/images/vegetables/carrot.webp
+    - assets/images/vegetables/potato.jpg
+    - assets/images/vegetables/tomato.webp
+    - assets/images/vegetables/bottle_gourd.webp
+    - assets/images/vegetables/lady_finger.webp
+    - assets/images/vegetables/onion.jpeg
+    - assets/images/vegetables/cabbage.jpg
+    - assets/images/vegetables/cauliflower.jpg
+    - assets/images/vegetables/capsicum.jpg
+    - assets/images/vegetables/bitter_gourd.jpeg
+    - assets/images/vegetables/corn.jpg
+    - assets/images/vegetables/spinach.jpg
+    - assets/images/vehicles/car.webp
+    - assets/images/vehicles/train.jpg
+    - assets/images/vehicles/plane.webp
+    - assets/images/vehicles/bicycle.jpg
+    - assets/images/vehicles/bus.jpg
+    - assets/images/vehicles/metro.jpg
+    - assets/images/vehicles/helicopter.webp
+    - assets/images/vehicles/bike.avif
+    - assets/images/vehicles/taxi.avif
+    - assets/images/vehicles/scooter.png
+    - assets/images/vehicles/jeep.png
+    - assets/images/vehicles/rickshaw.avif
+    - assets/images/cartoons/mickey.webp
+    - assets/images/cartoons/doraemon.webp
+    - assets/images/cartoons/spongebob.png
+    - assets/images/cartoons/donald_duck.webp
+    - assets/images/cartoons/dora.webp
+    - assets/images/cartoons/dorami.webp
+    - assets/images/cartoons/motu_patlu.webp
+    - assets/images/cartoons/oggy.webp
+    - assets/images/cartoons/chota_bheem.jpg
+    - assets/images/cartoons/pokemon.jpg
+    - assets/images/cartoons/minnie.jpg
+    - assets/images/cartoons/shinchan.jpg

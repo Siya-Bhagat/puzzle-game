@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ultimate Puzzle Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- 1. Home Page -->
+<section id="home" class="page">
+    <h1>🧩 Ultimate Puzzle Game</h1>
+    <button onclick="nextPage('instructions')">Start</button>
+</section>
+
+<!-- 2. Category Selection Page -->
+<section id="instructions" class="page" style="display:none;">
+    <h2>Select a Category</h2>
+    <div class="category-buttons">
+        <button onclick="loadCategory('animals')">Animals</button><br>
+        <button onclick="loadCategory('birds')">Birds</button><br>
+        <button onclick="loadCategory('flowers')">Flowers</button><br>
+        <button onclick="loadCategory('fruits')">Fruits</button><br>
+        <button onclick="loadCategory('vegetables')">Vegetables</button><br>
+        <button onclick="loadCategory('vehicles')">Vehicles</button><br>
+        <button onclick="loadCategory('cartoons')">Cartoons</button>
+    </div>
+</section>
+
+<!-- 3. Image Selection -->
+<section id="imageSelect" class="page" style="display:none;">
+    <h2>Select Puzzle Image</h2>
+    <div class="image-options" id="image-options-container">
+        <!-- Images will be loaded dynamically -->
+    </div>
+</section>
+
+<!-- 4. Grid Size Selection -->
+<section id="gridSelect" class="page" style="display:none;">
+    <h2>Select Grid Size</h2>
+    <button onclick="startGame(3,3)">3x3</button>
+    <button onclick="startGame(4,4)">4x4</button>
+    <button onclick="startGame(5,5)">5x5</button>
+    <button onclick="startGame(6,5)">6x5</button>
+</section>
+
+<!-- 5. Puzzle Game -->
+<section id="puzzleGame" class="page" style="display:none;">
+    <h2 id="timer">Time: 0s</h2>
+    <div id="puzzle-board" class="puzzle-board"></div>
+</section>
+
+<!-- 6. Result Page -->
+<section id="result" class="page" style="display:none;">
+    <h1>🎉 Puzzle Completed 🎉</h1>
+    <p id="time-taken"></p>
+    <button onclick="nextPage('home')">Play Again</button>
+</section>
+</body>
+</html>

@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    background: #010220;
+    color: #fff;
+    font-family: Arial;
+    text-align: center;
+}
+
+.page {
+    margin-top: 40px;
+}
+
+button {
+    margin: 10px;
+    font-size: 20px;
+    padding: 15px;
+    background: #00ffaa;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 200px;
+}
+
+.image-options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 360px;  /* Ensure 3 images of 100px + gaps fit */
+  margin: auto;
+}
+
+.select-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid #ccc;
+  transition: transform 0.2s;
+}
+
+.select-img:hover {
+  transform: scale(1.05);
+  border-color: #00bfff;
+}
+
+
+.puzzle-board {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px auto;
+    width: 450px;
+    height: 450px;
+    border: 4px solid #00ffaa;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #00ffaa;
+}
+
+.piece {
+    background-size: calc(100% * var(--cols)) calc(100% * var(--rows));
+    background-repeat: no-repeat;
+    border: 1px solid #333;
+    box-sizing: border-box;
+}
+
